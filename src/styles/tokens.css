@@ -1,0 +1,96 @@
+/* ============================================================
+   VPL Design Tokens  —  from VPL-Handoff-Spec.md v1.0
+   ============================================================ */
+
+:root {
+  /* --- Node State Colors --- */
+  --color-node-active:   #C9C9D9;
+  --color-node-inactive: #E8E8F0;
+  --color-node-selected: #B8B8CC;
+  --color-node-frozen:   #D4D4E0;
+  --color-node-warning:  #F4D96F;
+  --color-node-error:    #E8C4C4;
+
+  /* --- Node Border Colors by State --- */
+  --color-border-active:   #999999;
+  --color-border-inactive: #CCCCCC;
+  --color-border-selected: #4A90E2;
+  --color-border-frozen:   #999999;   /* dashed */
+  --color-border-warning:  #FFB81C;
+  --color-border-error:    #D0021B;
+
+  /* --- Text --- */
+  --color-text-primary:   #1a1a1a;
+  --color-text-secondary: #666666;
+  --color-text-tertiary:  #999999;
+
+  /* --- Ports --- */
+  --color-port-input:  #4A90E2;
+  --color-port-output: #7ED321;
+
+  /* --- Connections --- */
+  --color-connection-valid:   #4A90E2;
+  --color-connection-invalid: #D0021B;
+  --color-connection-hover:   #7CB342;
+
+  /* --- Canvas --- */
+  --color-canvas-bg:       #F5F5F5;
+  --color-grid-major:      #E0E0E0;
+  --color-grid-minor:      #F0F0F0;
+  --color-selection-bg:    rgba(74, 144, 226, 0.1);
+  --color-selection-border:#4A90E2;
+
+  /* --- Sidebar --- */
+  --color-sidebar-bg:    #FFFFFF;
+  --color-sidebar-border:#E0E0E0;
+  --color-tab-active-bg: #4A90E2;
+  --color-tab-active-fg: #FFFFFF;
+
+  /* --- Typography --- */
+  --font-family-base:  'Inter', sans-serif;
+  --font-family-mono:  'Inconsolata', monospace;
+
+  --font-node-title-size:    12px;
+  --font-node-title-weight:  500;
+  --font-port-label-size:    11px;
+  --font-port-label-weight:  400;
+  --font-input-value-size:   11px;
+  --font-category-tab-size:  12px;
+  --font-category-tab-weight:600;
+  --font-tooltip-size:       11px;
+
+  --line-height-tight:  1.2;
+  --line-height-normal: 1.4;
+
+  /* --- Spacing --- */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 24px;
+
+  /* --- Node Dimensions --- */
+  --node-width:        160px;
+  --node-title-height: 24px;
+  --node-port-height:  18px;
+  --node-min-height:   80px;
+  --port-dot-radius:   4px;
+  --port-spacing:      4px;
+
+  /* --- Borders & Corners --- */
+  --border-radius-sm: 2px;
+  --border-radius-md: 4px;
+  --border-radius-lg: 6px;
+  --border-width-thin:  1px;
+  --border-width-thick: 2px;
+
+  /* --- Shadows --- */
+  --shadow-light:  0 1px 2px rgba(0, 0, 0, 0.08);
+  --shadow-medium: 0 2px 4px rgba(0, 0, 0, 0.12);
+  --shadow-focus:  0 0 0 2px #4A90E2;
+
+  /* --- Motion --- */
+  --transition-fast:     150ms;
+  --transition-standard: 300ms;
+  --easing:              cubic-bezier(0.4, 0, 0.2, 1);
+}
